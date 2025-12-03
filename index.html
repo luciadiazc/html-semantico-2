@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html semántico</title>
+</head>
+<body>
+    <header>
+    <h1>HTML SEMÁNTICO</h1>
+    <!-- Menú de navegación -->
+     <nav>
+        <ul>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="quienessomos.html">Quiénes somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+        </ul>
+     </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Lo que nos motiva</h2>
+            <blockquote lang="en" title="Cita de Don Norman" cite="https://www.azquotes.es/author/18629-Donald_A_Norman?p=2">
+                <p>La gente propone, la ciencia estudia, la tecnología se conforma.</p>
+            </blockquote>
+            <p><cite>Don Norman </cite>dijo <q cite="https://www.azquotes.es/author/18629-Donald_A_Norman?p=2"> La gente propone, la ciencia estudia, la tecnología se conforma</q> en la conferencia de Sevilla Este</p>
+            <h2>PROYECTOS</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis atque quos inventore sed, temporibus optio dolor necessitatibus excepturi dignissimos culpa facilis expedita quaerat deserunt, consequatur delectus molestias autem fugit quia.</p>
+            <article>
+                <h3>Proyecto "El Semántico"</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <figure>
+                    <img src="https://picsum.photos/100/100" alt="Foto del proyecto el semántico">
+                    <figcaption>Proyecto realizado en Figma</figcaption>
+                </figure>
+            </article>
+            <article>
+                <h3>Lucía</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <img src="https://picsum.photos/100/100" alt="Foto Lucia">
+                <a href="vermas.html">Ver más</a>
+            </article>
+        </section>
+        <!-- section>h2{Equipo}+article*3>h3{Nombre $}+(p>lorem5)+img[src="https://picsum.photos/200/300"] -->
+        <section>
+            <h2>Equipo</h2>
+            <article>
+                <h3>Nombre 1</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <img src="https://picsum.photos/200/300" alt="">
+            </article>
+            <article>
+                <h3>Nombre 2</h3>
+                <p>Beatae sequi explicabo repellendus ipsum.</p>
+                <img src="https://picsum.photos/200/300" alt="">
+            </article>
+            <article>
+                <h3>Nombre 3</h3>
+                <p>Repellat in cupiditate animi repellendus.</p>
+                <img src="https://picsum.photos/200/300" alt="">
+            </article>
+        </section>
+    </main>
+    <aside>
+        <a href="https://empresa.com">
+            <img src="https://picsum.photos/50/50" alt="">
+        </a>
+    </aside>
+    <footer>
+        <address>
+            C/ Sevilla Este, nº 67
+            <br>
+            41020 Sevilla
+            <br>
+            <a href="tel:777777777" title="Contacta con nosotros">Teléfono 777 77 77 77</a>
+            <br>
+            <a href="mailto:hola@htmlsemantico.com" title="Contacta con nosotros">Email: hola@htmlsemantico.com</a>
+        </address>
+        <p>&copy; 2025 Lucía Díaz</p>
+    </footer>
+</body>
+</html>
